@@ -1,0 +1,19 @@
+/* Minimal base styles — you can replace with Tailwind if you want */
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+#root {
+  padding: 20px;
+}
+
+/* small utility to make the UI readable without Tailwind */
+.text-center { text-align: center; }
+.text-gray-500 { color: #6b7280; }
+.bg-white { background: #fff; }
+.rounded-xl { border-radius: 12px; }
+.shadow-lg { box-shadow: 0 10px 15px rgba(0,0,0,0.06); }
+.border { border: 1px solid #e6edf3; }
